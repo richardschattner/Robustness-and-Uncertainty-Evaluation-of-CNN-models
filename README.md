@@ -54,7 +54,7 @@ The trained models were evaluated on a test set, to which a fixed Evaluation Ima
 An example of the Image Corruptions applied to an image:
 
 **Evaluation Corruptions Example**
-![Evaluation Corruptions Example](plots\corrutions_visualized.png)
+![Evaluation Corruptions Example](plots/corrutions_visualized.png)
 
 Note that some corruptions are much harder distortions of the original image.
 In particular, Frost, Fog and Brightness are the strongest image alterations, while Gaussian Noise and Elastic Transform are more subtle.  
@@ -77,7 +77,7 @@ For stochastic models (MC Dropout, Deep Ensemble):
 
 The goal of these experiment was not to produce the model with the highest accuracy, but rather to compare the performance of different models under different training regimes.  
 The first and simplest metric to start with is prediction accuracy, this also gives a sense of the difficulty of each Image Corruption
-![Baseline Calibration Curves](plots\aggregated_accuracy.png)
+![Baseline Calibration Curves](plots/aggregated_accuracy.png)
 
 We can see that the same set of corruptions consistently appear difficult across the different training regimes.
 Training on strong Image Corruptions (Corruption list 3) aligns the prediction accuracy between different Image Corruptions, even those not seen in training, whereas weaker Image Corruptions (Corruption list 2) and training without Image Corruptions, Mixup and Dataaugmentation lead to a higher difference in prediction accuracies.
