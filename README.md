@@ -157,7 +157,7 @@ This is further evidenced in a comparison of the predictive entropy of the two m
 
 
 **(Predictive) Entropy Comparison**
-![(Predictive) Entropy Comparison](plots\aggregated_uncertainty.png)
+![(Predictive) Entropy Comparison](plots/aggregated_uncertainty.png)
 
 In line with the previous discussion, MC Dropout predictions have significantly lower predictive entropy than Deep Ensembles. 
 Most drastically this is the case when the models are trained on clean data only.
@@ -168,7 +168,7 @@ Next we consider mutual information, which can be used as a measure of the the d
 It can be used as a measure for epistemic/model uncertainty.
 
 **Mutual Information - Deep Ensemble**
-![Mutual Information - Deep Ensemble](plots\ensemble_mutual_information_barplot.png)
+![Mutual Information - Deep Ensemble](plots/ensemble_mutual_information_barplot.png)
 
 Deep Ensemble predictions disagree most on the hardest data corruptions, which is unsurprising, as we would also expect these to have the highest model uncertainty.  
 Note that the mutual information for all corruption types is the lowest in the baseline training regime, this is due to the fact that the clean training data distribution is the most narrow, so that separate submodels nevertheless learn similar features, leading to low mutual information.
